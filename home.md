@@ -1,4 +1,4 @@
-![그래픽_이미지](uploads/e970ee5e21f85df20bfac9e640633ed3/그래픽_이미지.png)
+[![그래픽_이미지](uploads/e970ee5e21f85df20bfac9e640633ed3/그래픽_이미지.png)](https://youtu.be/Cog_gz90nt0)
 
 ### **여러분의 자취 생활은 안녕하신가요?**
 
@@ -15,7 +15,7 @@
 
 <br/>
 
-### 🛒 [구글 스토어에서 발자취 다운로드하기 GO !](https://play.google.com/store/apps/details?id=com.baljc) 👈 <br><br>
-### 😎 [UCC 영상 보러가기 GO !](https://youtu.be/Cog_gz90nt0)
-
+### 🛒 [구글 스토어에서 발자취 다운로드하기 GO !](https://play.google.com/store/apps/details?id=com.baljc) 👈 <br><br><br>
+### 🐾 [발자취 웹 페이지 바로가기](https://baljc.com/)
+### 😎 [UCC 영상 보러가기](https://youtu.be/Cog_gz90nt0)
  <br/>
