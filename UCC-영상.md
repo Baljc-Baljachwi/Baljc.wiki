@@ -1,1 +1,1 @@
-### [📺 UCC 보러가기](https://youtu.be/4lb37wgbtYI)
+### [📺 UCC 보러가기](https://youtu.be/Cog_gz90nt0)
