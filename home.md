@@ -16,5 +16,6 @@
 <br/>
 
 ### 🛒 [구글 스토어에서 발자취 다운로드하기 GO !](https://play.google.com/store/apps/details?id=com.baljc) 👈 <br><br>
+### 😎 [UCC 영상 보러가기 GO !](https://youtu.be/Cog_gz90nt0)
 
  <br/>
