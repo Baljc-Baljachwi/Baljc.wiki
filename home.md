@@ -1,4 +1,4 @@
-[![그래픽_이미지](uploads/e970ee5e21f85df20bfac9e640633ed3/그래픽_이미지.png)](https://youtu.be/Cog_gz90nt0)
+![image](https://user-images.githubusercontent.com/11503910/175802833-3ad42dd6-c836-43ec-bdcb-091a146c1b93.png)
 
 ### **여러분의 자취 생활은 안녕하신가요?**
 
